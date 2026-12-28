@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>وظائف Frontend</title>
+<style>
+:root{color-scheme:light dark;--line:#8884;--accent:#2563eb}
+body{font-family:system-ui,sans-serif;max-width:760px;margin:auto;padding:16px}
+.bar{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}
+input,select,button{font:inherit;padding:8px;border:1px solid var(--line);border-radius:8px}
+input[type=search]{flex:1;min-width:180px}
+article{border:1px solid var(--line);border-radius:12px;padding:12px;margin:10px 0}
+article h2{font-size:1.05rem;margin:0 0 4px}
+a{color:var(--accent)} small{opacity:.75} .new{background:var(--accent);color:#fff;border-radius:6px;padding:0 6px}
+.applied{opacity:.5}
+</style>
+</head>
+<body>
+<h1>وظائف Frontend Developer</h1>
+<small id="meta">جاري التحميل…</small>
+<p>بحث مباشر (آخر الوظائف):
+ <a target="_blank" rel="noopener" href="https://www.linkedin.com/jobs/search/?keywords=frontend%20developer&location=Egypt&f_TPR=r86400">LinkedIn</a> ·
+ <a target="_blank" rel="noopener" href="https://wuzzuf.net/search/jobs/?q=frontend%20developer">Wuzzuf</a> ·
+ <a target="_blank" rel="noopener" href="https://www.bayt.com/en/egypt/jobs/frontend-developer-jobs/">Bayt</a></p>
+<div class="bar">
+ <input type="search" id="q" placeholder="ابحثي بالمسمى أو الشركة">
+ <select id="region"><option value="">كل الأماكن</option><option value="Egypt">مصر</option><option value="Saudi">السعودية</option><option value="Remote">Remote</option></select>
+ <select id="view"><option value="open">لسه ما قدمتش</option><option value="applied">قدمت عليها</option><option value="all">الكل</option></select>
+</div>
+<div id="list"></div>
+<script>
+const $ = id => document.getElementById(id);
+let jobs = [], applied = new Set();
+try { applied = new Set(JSON.parse(localStorage.getItem('applied') || '[]')); } catch {}
+function el(tag, text, props = {}) { const e = Object.assign(document.createElement(tag), props); if (text) e.textContent = text; return e; }
+function render() {
+  const q = $('q').value.toLowerCase(), region = $('region').value, view = $('view').value;
+  const shown = jobs.filter(j =>
+    `${j.title} ${j.company}`.toLowerCase().includes(q) && (!region || j.region === region) &&
+    (view === 'all' || applied.has(j.url) === (view === 'applied')));
+  $('list').replaceChildren(...shown.map(j => {
+    const card = el('article', '', { className: applied.has(j.url) ? 'applied' : '' });
+    const h = el('h2', j.title, { dir: 'auto' });
+    if (Date.now() - Date.parse(j.firstSeen) < 864e5) h.append(' ', el('span', 'جديد', { className: 'new' }));
+    const info = el('div', [j.company, j.location, j.source].filter(Boolean).join(' · '), { dir: 'auto' });
+    const bar = el('div', '', { className: 'bar' });
+    bar.append(el('a', 'التفاصيل والتقديم ↗', { href: j.url, target: '_blank', rel: 'noopener' }));
+    const b = el('button', applied.has(j.url) ? 'إلغاء "قدمت"' : 'قدمت ✓');
+    b.onclick = () => {
+      applied.has(j.url) ? applied.delete(j.url) : applied.add(j.url);
+      try { localStorage.setItem('applied', JSON.stringify([...applied])); } catch {}
+      render();
+    };
+    bar.append(b); card.append(h, info, bar); return card;
+  }));
+  if (!shown.length) $('list').append(el('p', 'مفيش وظائف مطابقة.'));
+}
+['q', 'region', 'view'].forEach(id => $(id).addEventListener('input', render));
+fetch('jobs.json', { cache: 'no-store' }).then(r => r.json()).then(d => {
+  jobs = d.jobs;
+  $('meta').textContent = d.updated ? `${jobs.length} وظيفة · آخر تحديث ${new Date(d.updated).toLocaleString('ar-EG')}` : 'لسه مفيش تحديث';
+  render();
+}).catch(() => $('meta').textContent = 'تعذر تحميل jobs.json');
+</script>
+</body>
+</html>
