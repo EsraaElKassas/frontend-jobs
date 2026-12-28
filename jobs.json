@@ -1,10 +1,111 @@
 {
- "updated": "2026-12-28T12:26:07.025Z",
+ "updated": "2026-12-28T12:28:53.413Z",
  "status": {
   "Remotive": 10,
-  "JSearch Egypt": "error: HTTP 401",
-  "JSearch Saudi": "error: HTTP 401",
-  "JSearch Remote": "error: HTTP 401"
+  "JSearch Egypt": 0,
+  "JSearch Saudi": 0,
+  "JSearch Remote": 10
  },
- "jobs": []
+ "jobs": [
+  {
+   "title": "100% Remote Frontend Developer (Angular / AWS)",
+   "company": "Jobfern",
+   "region": "Remote",
+   "location": "Anywhere",
+   "source": "Jobfern",
+   "url": "https://1812.7s.ct.ws/job/100-remote-frontend-developer-angular-aws-3",
+   "posted": "2026-12-28T00:00:00.000Z",
+   "firstSeen": "2026-12-28T12:28:53.413Z"
+  },
+  {
+   "title": ".Net Full stack Developer w/ Angular & AWS - 100% Remote",
+   "company": "Jobfern",
+   "region": "Remote",
+   "location": "Anywhere",
+   "source": "Jobfern",
+   "url": "https://1812.7s.ct.ws/job/net-full-stack-developer-w-angular-aws-100-remote-1",
+   "posted": "2026-12-26T00:00:00.000Z",
+   "firstSeen": "2026-12-28T12:28:53.413Z"
+  },
+  {
+   "title": "[Remote] Senior Front End Application Developer - Javascript / React / Angular",
+   "company": "Jobfern",
+   "region": "Remote",
+   "location": "Anywhere",
+   "source": "Jobfern",
+   "url": "https://1812.7s.ct.ws/job/remote-senior-front-end-application-developer-javascript-react-angular-d8470df9",
+   "posted": "2026-12-26T00:00:00.000Z",
+   "firstSeen": "2026-12-28T12:28:53.413Z"
+  },
+  {
+   "title": "Front End Angular Developer",
+   "company": "Uniworld Technologies",
+   "region": "Remote",
+   "location": "Anywhere",
+   "source": "Glassdoor",
+   "url": "https://www.glassdoor.com/job-listing/jv?jl=1008488941535",
+   "posted": "2026-12-26T00:00:00.000Z",
+   "firstSeen": "2026-12-28T12:28:53.413Z"
+  },
+  {
+   "title": "Frontend Web Developer (Angular)",
+   "company": "Jobfern",
+   "region": "Remote",
+   "location": "Anywhere",
+   "source": "Jobfern",
+   "url": "https://1812.7s.ct.ws/job/frontend-web-developer-angular",
+   "posted": "2026-12-26T00:00:00.000Z",
+   "firstSeen": "2026-12-28T12:28:53.413Z"
+  },
+  {
+   "title": "Angular tech Lead",
+   "company": "Jobfern",
+   "region": "Remote",
+   "location": "Anywhere",
+   "source": "Jobfern",
+   "url": "https://1812.7s.ct.ws/job/angular-tech-lead-7b133b41",
+   "posted": "2026-12-26T00:00:00.000Z",
+   "firstSeen": "2026-12-28T12:28:53.413Z"
+  },
+  {
+   "title": "Remote Senior .NET & Angular Product Builder | $80–$150/hr",
+   "company": "Jobfern",
+   "region": "Remote",
+   "location": "Anywhere",
+   "source": "Jobfern",
+   "url": "https://1812.7s.ct.ws/job/remote-senior-net-angular-product-builder-80-150-hr-b213ee17",
+   "posted": "2026-12-25T00:00:00.000Z",
+   "firstSeen": "2026-12-28T12:28:53.413Z"
+  },
+  {
+   "title": "UI developer with Angular + React",
+   "company": "Apex Informatics",
+   "region": "Remote",
+   "location": "Anywhere",
+   "source": "ZipRecruiter",
+   "url": "https://www.ziprecruiter.com/c/Apex-Informatics/Job/UI-developer-with-Angular-+-React/-in-Remote,US?jid=3e87657a012ac720",
+   "posted": "2026-12-25T00:00:00.000Z",
+   "firstSeen": "2026-12-28T12:28:53.413Z"
+  },
+  {
+   "title": "MES Full Stack Developer - .NET, C# or Angular C#.NET   - full Remote / Home office",
+   "company": "Jobfern",
+   "region": "Remote",
+   "location": "Anywhere",
+   "source": "Jobfern",
+   "url": "https://1812.7s.ct.ws/job/mes-full-stack-developer-net-c-or-angular-c-net-full-remote-home-office",
+   "posted": "2026-12-25T00:00:00.000Z",
+   "firstSeen": "2026-12-28T12:28:53.413Z"
+  },
+  {
+   "title": "Senior Front-End Javascript Developers (React or Angular) - Full remote in USD",
+   "company": "Jobfern",
+   "region": "Remote",
+   "location": "Anywhere",
+   "source": "Jobfern",
+   "url": "https://1812.7s.ct.ws/job/senior-front-end-javascript-developers-react-or-angular-full-remote-in-usd-1",
+   "posted": "2026-12-25T00:00:00.000Z",
+   "firstSeen": "2026-12-28T12:28:53.413Z"
+  }
+ ]
 }
