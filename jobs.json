@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-28T12:18:06.765Z",
+ "updated": "2026-12-28T12:26:07.025Z",
  "status": {
   "Remotive": 10,
-  "JSearch Egypt": "error: Cannot convert argument to a ByteString because the character at index 7 has a value of 8226 which is greater than 255.",
-  "JSearch Saudi": "error: Cannot convert argument to a ByteString because the character at index 7 has a value of 8226 which is greater than 255.",
-  "JSearch Remote": "error: Cannot convert argument to a ByteString because the character at index 7 has a value of 8226 which is greater than 255."
+  "JSearch Egypt": "error: HTTP 401",
+  "JSearch Saudi": "error: HTTP 401",
+  "JSearch Remote": "error: HTTP 401"
  },
  "jobs": []
 }
