@@ -1,12 +1,62 @@
 {
- "updated": "2026-12-28T12:28:53.413Z",
+ "updated": "2026-12-29T00:53:16.081Z",
  "status": {
   "Remotive": 10,
-  "JSearch Egypt": 0,
-  "JSearch Saudi": 0,
-  "JSearch Remote": 10
+  "JSearch Egypt": 1,
+  "JSearch Saudi": 1,
+  "JSearch Remote": 4
  },
  "jobs": [
+  {
+   "title": "Senior React Developer (React, TypeScript, Node.js)",
+   "company": "Arrow Electronics",
+   "region": "Egypt",
+   "location": "القاهرة     •  عبر Arrow Electronics Jobs",
+   "source": "Arrow Electronics Jobs",
+   "url": "https://careers.arrow.com/us/en/job/R248222/Senior-React-Developer-React-TypeScript-Node-js",
+   "posted": null,
+   "firstSeen": "2026-12-29T00:53:16.081Z"
+  },
+  {
+   "title": "Full Stack Web Developer Intern - Remote",
+   "company": "Business Web Solutions",
+   "region": "Saudi",
+   "location": "الرياض     •  عبر Recruit.net",
+   "source": "Recruit.net",
+   "url": "https://www.recruit.net/job/full-stack-web-developer-jobs/D7375168F0FF818A",
+   "posted": null,
+   "firstSeen": "2026-12-29T00:53:16.081Z"
+  },
+  {
+   "title": "Nuxt.js Frontend Developer (Contentful) - Remote Work",
+   "company": "JobVerse",
+   "region": "Remote",
+   "location": "Anywhere",
+   "source": "JobVerse",
+   "url": "https://jobverse.kozow.com/remote-jobs/nuxtjs-frontend-developer-contentful-remote-work",
+   "posted": "2026-12-28T00:00:00.000Z",
+   "firstSeen": "2026-12-29T00:53:16.081Z"
+  },
+  {
+   "title": "Front End Development Mentor",
+   "company": "Thinkful",
+   "region": "Remote",
+   "location": "Anywhere",
+   "source": "ZipRecruiter",
+   "url": "https://www.ziprecruiter.com/c/Thinkful/Job/Front-End-Development-Mentor/-in-Remote,US?jid=3fd5baf5f3ca7b2d",
+   "posted": "2026-12-27T00:00:00.000Z",
+   "firstSeen": "2026-12-29T00:53:16.081Z"
+  },
+  {
+   "title": "Frontend Engineer, Ads Campaign Manager at Reddit",
+   "company": "Feedinkoo: Remote Jobs",
+   "region": "Remote",
+   "location": "Anywhere",
+   "source": "JobLeads",
+   "url": "https://www.jobleads.com/us/job/frontend-engineer-ads-campaign-manager-at-reddit--united-states--ef8eec91ba485246cacf68983760f8498",
+   "posted": "2026-12-27T00:00:00.000Z",
+   "firstSeen": "2026-12-29T00:53:16.081Z"
+  },
   {
    "title": "100% Remote Frontend Developer (Angular / AWS)",
    "company": "Jobfern",
