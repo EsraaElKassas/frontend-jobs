@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T13:24:30.038Z",
+ "updated": "2026-12-29T22:38:11.523Z",
  "status": {
   "Remotive": 10,
   "JSearch Egypt": 0,
@@ -7,6 +7,26 @@
   "JSearch Remote": 10
  },
  "jobs": [
+  {
+   "title": "Fullstack Developer Java + Angular + SpringBoot",
+   "company": "Affinity",
+   "region": "Remote",
+   "location": "Anywhere",
+   "source": "JobLeads",
+   "url": "https://www.jobleads.com/us/job/fullstack-developer-java-angular-springboot--united-states--e7d7761120c61b3517a35832f46011ac8",
+   "posted": "2026-12-28T23:00:00.000Z",
+   "firstSeen": "2026-12-29T22:38:11.523Z"
+  },
+  {
+   "title": "Remote Angular Front-End Engineer; TypeScript",
+   "company": "Coforge Limited",
+   "region": "Remote",
+   "location": "Anywhere",
+   "source": "Learn4Good",
+   "url": "https://www.learn4good.com/jobs/online_remote/software_development/5755597766/e/",
+   "posted": "2026-12-26T00:00:00.000Z",
+   "firstSeen": "2026-12-29T22:38:11.523Z"
+  },
   {
    "title": "Frontend Engineer (Next.js & React) – LATAM at LumiMeds",
    "company": "Feedinkoo: Remote Jobs",
