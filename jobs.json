@@ -1,12 +1,62 @@
 {
- "updated": "2026-12-29T00:53:16.081Z",
+ "updated": "2026-12-29T13:24:30.038Z",
  "status": {
   "Remotive": 10,
-  "JSearch Egypt": 1,
-  "JSearch Saudi": 1,
-  "JSearch Remote": 4
+  "JSearch Egypt": 0,
+  "JSearch Saudi": 0,
+  "JSearch Remote": 10
  },
  "jobs": [
+  {
+   "title": "Frontend Engineer (Next.js & React) – LATAM at LumiMeds",
+   "company": "Feedinkoo: Remote Jobs",
+   "region": "Remote",
+   "location": "Anywhere",
+   "source": "JobLeads",
+   "url": "https://www.jobleads.com/us/job/frontend-engineer-next-js-react-latam-at-lumimeds--united-states--e0984097f4752649fbc763295f64cf753",
+   "posted": "2026-12-27T00:00:00.000Z",
+   "firstSeen": "2026-12-29T13:24:30.038Z"
+  },
+  {
+   "title": "Contract Senior Full-Stack Software Engineer (.NET / Angular)",
+   "company": "Jobfern",
+   "region": "Remote",
+   "location": "Anywhere",
+   "source": "Jobfern",
+   "url": "https://1812.7s.ct.ws/job/contract-senior-full-stack-software-engineer-net-angular-05cf6721",
+   "posted": "2026-12-27T00:00:00.000Z",
+   "firstSeen": "2026-12-29T13:24:30.038Z"
+  },
+  {
+   "title": "Angular Developer with Springboot",
+   "company": "Jobfern",
+   "region": "Remote",
+   "location": "Anywhere",
+   "source": "Jobfern",
+   "url": "https://1812.7s.ct.ws/job/angular-developer-with-springboot-4fd6302f",
+   "posted": "2026-12-27T00:00:00.000Z",
+   "firstSeen": "2026-12-29T13:24:30.038Z"
+  },
+  {
+   "title": "Front-End Developer  (Remote/Senior Level/Angular)",
+   "company": "Jobfern",
+   "region": "Remote",
+   "location": "Anywhere",
+   "source": "Jobfern",
+   "url": "https://1812.7s.ct.ws/job/front-end-developer-remote-senior-level-angular-912f841e",
+   "posted": "2026-12-26T00:00:00.000Z",
+   "firstSeen": "2026-12-29T13:24:30.038Z"
+  },
+  {
+   "title": "Angular and JAVA Full Stack Developer Sr",
+   "company": "Jobfern",
+   "region": "Remote",
+   "location": "Anywhere",
+   "source": "Jobfern",
+   "url": "https://1812.7s.ct.ws/job/angular-and-java-full-stack-developer-sr-76ac6834",
+   "posted": "2026-12-26T00:00:00.000Z",
+   "firstSeen": "2026-12-29T13:24:30.038Z"
+  },
   {
    "title": "Senior React Developer (React, TypeScript, Node.js)",
    "company": "Arrow Electronics",
