@@ -1,12 +1,82 @@
 {
- "updated": "2026-12-29T22:38:11.523Z",
+ "updated": "2026-12-30T12:39:51.519Z",
  "status": {
   "Remotive": 10,
   "JSearch Egypt": 0,
-  "JSearch Saudi": 0,
+  "JSearch Saudi": "error: The operation was aborted due to timeout",
   "JSearch Remote": 10
  },
  "jobs": [
+  {
+   "title": "1221 - Fullstack Developer (.Net & Angular)",
+   "company": "GoFasti",
+   "region": "Remote",
+   "location": "Anywhere",
+   "source": "DailyRemote",
+   "url": "https://dailyremote.com/remote-job/1221-fullstack-developer-net-angular-6122320",
+   "posted": "2026-12-29T23:00:00.000Z",
+   "firstSeen": "2026-12-30T12:39:51.519Z"
+  },
+  {
+   "title": "Front End Developer (Angular)",
+   "company": "Analytics Solutions",
+   "region": "Remote",
+   "location": "Anywhere",
+   "source": "Dice",
+   "url": "https://www.dice.com/job-detail/034bddb8-bafb-432e-b5fe-2299cc84cc57",
+   "posted": "2026-12-29T16:00:00.000Z",
+   "firstSeen": "2026-12-30T12:39:51.519Z"
+  },
+  {
+   "title": "Angular Developer - Remote",
+   "company": "NAVA Software Solutions",
+   "region": "Remote",
+   "location": "Anywhere",
+   "source": "ZipRecruiter",
+   "url": "https://www.ziprecruiter.com/c/Nava-Software-Solutions/Job/Angular-Developer/-in-Englewood,CO?jid=a194f8aafc89a074",
+   "posted": "2026-12-28T00:00:00.000Z",
+   "firstSeen": "2026-12-30T12:39:51.519Z"
+  },
+  {
+   "title": "Full Stack Developer; Angular​/.NET Remote – Europe | Freelance",
+   "company": "Grow-Talent",
+   "region": "Remote",
+   "location": "Anywhere",
+   "source": "Learn4Good",
+   "url": "https://www.learn4good.com/jobs/online_remote/software_development/5763907081/e/",
+   "posted": "2026-12-28T00:00:00.000Z",
+   "firstSeen": "2026-12-30T12:39:51.519Z"
+  },
+  {
+   "title": "Full Stack Java Developer (Java, Spring Boot, React/Angular, Cloud)",
+   "company": "Scalable Systems",
+   "region": "Remote",
+   "location": "Anywhere",
+   "source": "Dice",
+   "url": "https://www.dice.com/job-detail/cc56bf83-3bd6-4079-823e-7062f0a6bef5",
+   "posted": "2026-12-28T00:00:00.000Z",
+   "firstSeen": "2026-12-30T12:39:51.519Z"
+  },
+  {
+   "title": "Angular Developer - Remote",
+   "company": "Jobfern",
+   "region": "Remote",
+   "location": "Anywhere",
+   "source": "Jobfern",
+   "url": "https://1812.7s.ct.ws/job/angular-developer-remote-f05a3f05",
+   "posted": "2026-12-27T00:00:00.000Z",
+   "firstSeen": "2026-12-30T12:39:51.519Z"
+  },
+  {
+   "title": "Senior Front-End Developer (Angular / JavaScript) – 100% Remote",
+   "company": "Jobfern",
+   "region": "Remote",
+   "location": "Anywhere",
+   "source": "Jobfern",
+   "url": "https://1812.7s.ct.ws/job/senior-front-end-developer-angular-javascript-100-remote-e4e87194",
+   "posted": "2026-12-27T00:00:00.000Z",
+   "firstSeen": "2026-12-30T12:39:51.519Z"
+  },
   {
    "title": "Fullstack Developer Java + Angular + SpringBoot",
    "company": "Affinity",
