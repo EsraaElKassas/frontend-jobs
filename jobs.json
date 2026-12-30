@@ -1,12 +1,62 @@
 {
- "updated": "2026-12-30T12:39:51.519Z",
+ "updated": "2026-12-30T23:33:47.787Z",
  "status": {
   "Remotive": 10,
   "JSearch Egypt": 0,
-  "JSearch Saudi": "error: The operation was aborted due to timeout",
-  "JSearch Remote": 10
+  "JSearch Saudi": 0,
+  "JSearch Remote": 9
  },
  "jobs": [
+  {
+   "title": "Full-Stack Developer (m / w / d) | C# & Angular | SaaS-Startup im Gesundheitswesen | Remote / Hybrid",
+   "company": "Cinify",
+   "region": "Remote",
+   "location": "Anywhere",
+   "source": "Recruit.net",
+   "url": "https://www.recruit.net/job/full-stack-developer-c-angular-jobs/79D81EBE29A95FF6",
+   "posted": "2026-12-29T00:00:00.000Z",
+   "firstSeen": "2026-12-30T23:33:47.787Z"
+  },
+  {
+   "title": "Full-Stack Engineer (Angular, AI-assisted development)",
+   "company": "SPD Technology",
+   "region": "Remote",
+   "location": "Anywhere",
+   "source": "JobLeads",
+   "url": "https://www.jobleads.com/us/job/full-stack-engineer-angular-ai-assisted-development--united-states--e6188571996e63d63427bb10cfa747976",
+   "posted": "2026-12-28T00:00:00.000Z",
+   "firstSeen": "2026-12-30T23:33:47.787Z"
+  },
+  {
+   "title": "Desarrollador Full-Stack Senior | Node.js, Angular y Azure (Remoto)",
+   "company": "The White Team",
+   "region": "Remote",
+   "location": "Anywhere",
+   "source": "JobLeads",
+   "url": "https://www.jobleads.com/us/job/desarrollador-full-stack-senior-node-js-angular-y-azure-remoto--united-states--eb70dcfe2552d96cae49384aa946b2212",
+   "posted": "2026-12-27T00:00:00.000Z",
+   "firstSeen": "2026-12-30T23:33:47.787Z"
+  },
+  {
+   "title": "Remote React & Next.js Product Experience Developer",
+   "company": "Yestonite LTD",
+   "region": "Remote",
+   "location": "Anywhere",
+   "source": "JobLeads",
+   "url": "https://www.jobleads.com/us/job/remote-react-next-js-product-experience-developer--united-states--e06421e25ac2028c3038ce79eb62803db",
+   "posted": "2026-12-27T00:00:00.000Z",
+   "firstSeen": "2026-12-30T23:33:47.787Z"
+  },
+  {
+   "title": "Frontend Angular Developer - a leading tech company",
+   "company": "JobVerse",
+   "region": "Remote",
+   "location": "Anywhere",
+   "source": "JobVerse",
+   "url": "https://jobverse.kozow.com/remote-jobs/frontend-angular-developer-vn",
+   "posted": "2026-12-27T00:00:00.000Z",
+   "firstSeen": "2026-12-30T23:33:47.787Z"
+  },
   {
    "title": "1221 - Fullstack Developer (.Net & Angular)",
    "company": "GoFasti",
