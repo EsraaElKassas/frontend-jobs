@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T13:29:10.026Z",
+ "updated": "2027-01-01T22:37:50.954Z",
  "status": {
   "Remotive": 9,
   "JSearch Egypt": 0,
@@ -7,6 +7,56 @@
   "JSearch Remote": 10
  },
  "jobs": [
+  {
+   "title": "Angular JS developer",
+   "company": "ACI Infotech",
+   "region": "Remote",
+   "location": "Anywhere",
+   "source": "ZipRecruiter",
+   "url": "https://www.ziprecruiter.com/c/ACI-Infotech/Job/Angular-JS-developer/-in-Remote,US?jid=2a2f2fe9150047c7",
+   "posted": "2026-12-31T23:00:00.000Z",
+   "firstSeen": "2027-01-01T22:37:50.954Z"
+  },
+  {
+   "title": "FullStack Developer (Angular, .Net) - Parttime 20 Hours",
+   "company": "Saviance Technologies",
+   "region": "Remote",
+   "location": "Anywhere",
+   "source": "BeBee",
+   "url": "https://bebee.com/us/jobs/fullstack-developer-angular-net-parttime-20-hours-saviance-technologies-cambridge--ss-us-1eqtopz",
+   "posted": "2026-12-31T23:00:00.000Z",
+   "firstSeen": "2027-01-01T22:37:50.954Z"
+  },
+  {
+   "title": "Remote Angular Engineer",
+   "company": "VettedBench",
+   "region": "Remote",
+   "location": "Anywhere",
+   "source": "Trabajo.org",
+   "url": "https://us.trabajo.org/job-28662-3368ffe28101a24736574721dd9d6d25",
+   "posted": "2026-12-31T00:00:00.000Z",
+   "firstSeen": "2027-01-01T22:37:50.954Z"
+  },
+  {
+   "title": "Angular Developer / Durham, NC ( Remote ), 6+ Months Contract",
+   "company": "Jobfern",
+   "region": "Remote",
+   "location": "Anywhere",
+   "source": "Jobfern",
+   "url": "https://1812.7s.ct.ws/job/angular-developer-durham-nc-remote-6-months-contract-d5068c62",
+   "posted": "2026-12-29T00:00:00.000Z",
+   "firstSeen": "2027-01-01T22:37:50.954Z"
+  },
+  {
+   "title": "Remote Angular Frontend Developer | Build Data- SaaS",
+   "company": "Agility PR Solutions LLC",
+   "region": "Remote",
+   "location": "Anywhere",
+   "source": "Learn4Good",
+   "url": "https://www.learn4good.com/jobs/online_remote/software_development/5767212783/e/",
+   "posted": "2026-12-29T00:00:00.000Z",
+   "firstSeen": "2027-01-01T22:37:50.954Z"
+  },
   {
    "title": "Remote Angular Developer: Full-Time Contract Position",
    "company": "Jobfern",
