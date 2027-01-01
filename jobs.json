@@ -1,12 +1,92 @@
 {
- "updated": "2026-12-31T22:33:07.462Z",
+ "updated": "2027-01-01T13:29:10.026Z",
  "status": {
   "Remotive": 9,
   "JSearch Egypt": 0,
   "JSearch Saudi": 0,
-  "JSearch Remote": 7
+  "JSearch Remote": 10
  },
  "jobs": [
+  {
+   "title": "Remote Angular Developer: Full-Time Contract Position",
+   "company": "Jobfern",
+   "region": "Remote",
+   "location": "Anywhere",
+   "source": "Jobfern",
+   "url": "https://1812.7s.ct.ws/job/remote-angular-developer-full-time-contract-position-29b684c1",
+   "posted": "2026-12-30T00:00:00.000Z",
+   "firstSeen": "2027-01-01T13:29:10.026Z"
+  },
+  {
+   "title": "Front-End Developer: Angular UI",
+   "company": "The Timberline Group Company",
+   "region": "Remote",
+   "location": "Anywhere",
+   "source": "Trabajo.org",
+   "url": "https://us.trabajo.org/job-5381-1202a2dc9c9a317eceb51646ec62a1a2",
+   "posted": "2026-12-30T00:00:00.000Z",
+   "firstSeen": "2027-01-01T13:29:10.026Z"
+  },
+  {
+   "title": "Front End Developer (Angular)",
+   "company": "Jobfern",
+   "region": "Remote",
+   "location": "Anywhere",
+   "source": "Jobfern",
+   "url": "https://1812.7s.ct.ws/job/front-end-developer-angular-faea263d",
+   "posted": "2026-12-30T00:00:00.000Z",
+   "firstSeen": "2027-01-01T13:29:10.026Z"
+  },
+  {
+   "title": "Front End Java & Angular Developer",
+   "company": "Jobfern",
+   "region": "Remote",
+   "location": "Anywhere",
+   "source": "Jobfern",
+   "url": "https://1812.7s.ct.ws/job/front-end-java-angular-developer-1598d0b3",
+   "posted": "2026-12-30T00:00:00.000Z",
+   "firstSeen": "2027-01-01T13:29:10.026Z"
+  },
+  {
+   "title": "Angular Developer - 100% Remote",
+   "company": "Jobfern",
+   "region": "Remote",
+   "location": "Anywhere",
+   "source": "Jobfern",
+   "url": "https://1812.7s.ct.ws/job/angular-developer-100-remote-e3fd97b1",
+   "posted": "2026-12-29T00:00:00.000Z",
+   "firstSeen": "2027-01-01T13:29:10.026Z"
+  },
+  {
+   "title": "^Senior Angular Developer - 6681230",
+   "company": "1063 Accenture Flex LLC Company",
+   "region": "Remote",
+   "location": "Anywhere",
+   "source": "Workday",
+   "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/XMLNAME--Senior-Angular-Developer---6681230_15061433",
+   "posted": "2026-12-29T00:00:00.000Z",
+   "firstSeen": "2027-01-01T13:29:10.026Z"
+  },
+  {
+   "title": "Stack Developer - C# / Angular[100% remote]",
+   "company": "Jobfern",
+   "region": "Remote",
+   "location": "Anywhere",
+   "source": "Jobfern",
+   "url": "https://1812.7s.ct.ws/job/stack-developer-c-angular-100-remote-65606141",
+   "posted": "2026-12-29T00:00:00.000Z",
+   "firstSeen": "2027-01-01T13:29:10.026Z"
+  },
+  {
+   "title": "Angular Developer/Technical lead",
+   "company": "Jobfern",
+   "region": "Remote",
+   "location": "Anywhere",
+   "source": "Jobfern",
+   "url": "https://1812.7s.ct.ws/job/angular-developer-technical-lead-c2c52641",
+   "posted": "2026-12-29T00:00:00.000Z",
+   "firstSeen": "2027-01-01T13:29:10.026Z"
+  },
   {
    "title": "Remote Senior Angular Modernization Lead; German",
    "company": "SQUARE ONE RESOURCES sp. z o.o.",
