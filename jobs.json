@@ -1,12 +1,122 @@
 {
- "updated": "2027-01-01T22:37:50.954Z",
+ "updated": "2027-01-02T12:00:02.027Z",
  "status": {
   "Remotive": 9,
-  "JSearch Egypt": 0,
+  "JSearch Egypt": 4,
   "JSearch Saudi": 0,
   "JSearch Remote": 10
  },
  "jobs": [
+  {
+   "title": "Frontend Developer",
+   "company": "Axis",
+   "region": "Egypt",
+   "location": "القاهرة     •  عبر Axis Career Site",
+   "source": "Axis Career Site",
+   "url": "https://careers.axisapp.com/jobs/8955584-frontend-developer",
+   "posted": null,
+   "firstSeen": "2027-01-02T12:00:02.027Z"
+  },
+  {
+   "title": "Senior Angular Developer",
+   "company": "Tawzef",
+   "region": "Egypt",
+   "location": "القاهرة     •  عبر Recruit.net",
+   "source": "Recruit.net",
+   "url": "https://www.recruit.net/job/senior-angular-developer-jobs/095C660678330C56",
+   "posted": null,
+   "firstSeen": "2027-01-02T12:00:02.027Z"
+  },
+  {
+   "title": "Founding Frontend Engineer ($150–175/hr)",
+   "company": "Begun",
+   "region": "Remote",
+   "location": "Anywhere",
+   "source": "LinkedIn",
+   "url": "https://www.linkedin.com/jobs/view/founding-frontend-engineer-%24150%E2%80%93175-hr-at-begun-4501076302",
+   "posted": "2027-01-01T00:00:00.000Z",
+   "firstSeen": "2027-01-02T12:00:02.027Z"
+  },
+  {
+   "title": "Senior Front-End Developer (React + TypeScript) | Fulltime | Remote (EST)",
+   "company": "Two95 International",
+   "region": "Remote",
+   "location": "Anywhere",
+   "source": "Mediabistro",
+   "url": "https://www.mediabistro.com/jobs/3544469150-senior-front-end-developer-react-typescript-fulltime-remote-est",
+   "posted": "2027-01-01T00:00:00.000Z",
+   "firstSeen": "2027-01-02T12:00:02.027Z"
+  },
+  {
+   "title": "Frontend Developer (React / Next.js)",
+   "company": "YesAstrology",
+   "region": "Remote",
+   "location": "Anywhere",
+   "source": "Mediabistro",
+   "url": "https://www.mediabistro.com/jobs/3544466643-frontend-developer-react-nextjs",
+   "posted": "2027-01-01T00:00:00.000Z",
+   "firstSeen": "2027-01-02T12:00:02.027Z"
+  },
+  {
+   "title": "Junior Web Frontend Engineer - JS, CSS, React, Flutter",
+   "company": "Canonical Ltd.",
+   "region": "Remote",
+   "location": "Anywhere",
+   "source": "Mediabistro",
+   "url": "https://www.mediabistro.com/jobs/3544469523-junior-web-frontend-engineer-js-css-react-flutter",
+   "posted": "2027-01-01T00:00:00.000Z",
+   "firstSeen": "2027-01-02T12:00:02.027Z"
+  },
+  {
+   "title": "Remote Front End Developer Job for Two-Sided Marketplace (Part-time)",
+   "company": "Toptal",
+   "region": "Remote",
+   "location": "Anywhere",
+   "source": "Toptal",
+   "url": "https://www.toptal.com/freelance-jobs/developers/front-end/remote-front-end-developer-job-for-two-sided-marketplace-part-time-90",
+   "posted": "2026-12-31T00:00:00.000Z",
+   "firstSeen": "2027-01-02T12:00:02.027Z"
+  },
+  {
+   "title": "Frontend & Test Automation Developer - React / TypeScript",
+   "company": "Eton Technologies Pvt. Ltd.",
+   "region": "Remote",
+   "location": "Anywhere",
+   "source": "Trabajo.org",
+   "url": "https://us.trabajo.org/job-28646-dedab519ad4b52080d86f1e100238edd",
+   "posted": "2026-12-31T00:00:00.000Z",
+   "firstSeen": "2027-01-02T12:00:02.027Z"
+  },
+  {
+   "title": "Senior React frontend developer",
+   "company": "Navtech, Inc.",
+   "region": "Remote",
+   "location": "Anywhere",
+   "source": "ZipRecruiter",
+   "url": "https://www.ziprecruiter.com/c/Navtech/Job/Senior-React-frontend-developer/-in-Miami,FL?jid=3f2097866027b477",
+   "posted": "2026-12-31T00:00:00.000Z",
+   "firstSeen": "2027-01-02T12:00:02.027Z"
+  },
+  {
+   "title": "Remote WordPress Front-End Developer | Own",
+   "company": "Cambridge Information Group Inc",
+   "region": "Remote",
+   "location": "Anywhere",
+   "source": "Learn4Good",
+   "url": "https://www.learn4good.com/jobs/online_remote/software_development/5771411338/e/",
+   "posted": "2026-12-30T00:00:00.000Z",
+   "firstSeen": "2027-01-02T12:00:02.027Z"
+  },
+  {
+   "title": "Mid Level React​/Redux Frontend Developer; Remote",
+   "company": "GovCIO",
+   "region": "Remote",
+   "location": "Anywhere",
+   "source": "Learn4Good",
+   "url": "https://www.learn4good.com/jobs/online_remote/software_development/5768207799/e/",
+   "posted": "2026-12-30T00:00:00.000Z",
+   "firstSeen": "2027-01-02T12:00:02.027Z"
+  },
   {
    "title": "Angular JS developer",
    "company": "ACI Infotech",
